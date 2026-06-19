@@ -1,0 +1,10 @@
+toda vez que o cliente entrar colocar uma opcao para o usuario 
+colocar um username, regsitrar como chave em uma hash  table, 
+o valor a ser usado na hash table vai ser o id do web socket
+
+registro de usuarios na hash table 
+e mandar direct ex @duda mensagem
+
+metodos
+broadcast.emit()
+to(id).emit()
